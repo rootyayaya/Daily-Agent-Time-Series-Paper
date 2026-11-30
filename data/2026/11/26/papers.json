@@ -1,0 +1,61 @@
+[
+  {
+    "arxiv_id": "2611.35363",
+    "version": 1,
+    "title": "Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes",
+    "authors": [
+      "Tianle Hu",
+      "Hong Chen",
+      "Yenjou Wang"
+    ],
+    "author_count": 3,
+    "categories": [
+      "cs.AI"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2611.35363",
+    "pdf_url": "https://arxiv.org/pdf/2611.35363v1",
+    "github_url": "",
+    "published": "2026-11-26",
+    "tags": [
+      "Agentic Time Series",
+      "Knowledge Graph",
+      "Local LLM",
+      "Temporal Behavior Interpretation",
+      "Smart Home",
+      "LoRA Fine-tuning",
+      "Rolling Window",
+      "Privacy-preserving",
+      "Natural Language Report Generation"
+    ],
+    "relevance_score": 7.5,
+    "md_path": "data/2026/11/26/knowledge-graph-guided-temporal-behavior-interpretation-with-a-local-llm-agent-i.md"
+  },
+  {
+    "arxiv_id": "2611.35964",
+    "version": 1,
+    "title": "A Semantic Agent Architecture for Sensor Fusion in Multi-Sensor Space Debris Tracking",
+    "authors": [
+      "Sergio Ramírez-Gallego"
+    ],
+    "author_count": 1,
+    "categories": [
+      "cs.AI"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2611.35964",
+    "pdf_url": "https://arxiv.org/pdf/2611.35964v1",
+    "github_url": "",
+    "published": "2026-11-26",
+    "tags": [
+      "多智能体架构",
+      "LLM推理",
+      "传感器融合",
+      "可解释性",
+      "数据关联",
+      "语义评估",
+      "空间碎片追踪",
+      "文本驱动场景生成"
+    ],
+    "relevance_score": 7.5,
+    "md_path": "data/2026/11/26/a-semantic-agent-architecture-for-sensor-fusion-in-multi-sensor-space-debris-tra.md"
+  }
+]

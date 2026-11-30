@@ -1,0 +1,37 @@
+[
+  {
+    "arxiv_id": "2611.36854",
+    "version": 1,
+    "title": "HandContextLLM: Task-Aware Evidence Selection for Continuous Hand-Task Understanding and Forecasting",
+    "authors": [
+      "Chiyue Wang",
+      "Dong She",
+      "Yang Gao",
+      "Zhanpeng Jin"
+    ],
+    "author_count": 4,
+    "categories": [
+      "cs.AI",
+      "cs.CL",
+      "cs.HC"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2611.36854",
+    "pdf_url": "https://arxiv.org/pdf/2611.36854v1",
+    "github_url": "",
+    "published": "2026-11-27",
+    "tags": [
+      "传感器语言模型",
+      "任务感知证据选择",
+      "可穿戴传感器",
+      "IMU/sEMG",
+      "滚动记忆",
+      "任务阶段定位",
+      "下一动作预测",
+      "多模态时序理解",
+      "证据路由",
+      "上下文推理"
+    ],
+    "relevance_score": 6.5,
+    "md_path": "data/2026/11/27/handcontextllm-task-aware-evidence-selection-for-continuous-hand-task-understand.md"
+  }
+]
