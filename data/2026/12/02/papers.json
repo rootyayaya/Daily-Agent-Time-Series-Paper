@@ -1,0 +1,100 @@
+[
+  {
+    "arxiv_id": "2612.03803",
+    "version": 1,
+    "title": "STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio-Temporal Episodic Memory",
+    "authors": [
+      "Han Wu",
+      "Hongyu Chen",
+      "Hongyan Zhang"
+    ],
+    "author_count": 3,
+    "categories": [
+      "cs.AI",
+      "cs.CV"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.03803",
+    "pdf_url": "https://arxiv.org/pdf/2612.03803v1",
+    "github_url": "",
+    "published": "2026-12-02",
+    "tags": [
+      "Agentic Time Series",
+      "Spatio-Temporal Episodic Memory",
+      "Abductive Reasoning",
+      "Evidence Routing",
+      "Uncertainty-Triggered Retrieval",
+      "Report Generation",
+      "Long-Horizon Sparse State Evolution",
+      "Training-Free Framework",
+      "Retroactive Consolidation",
+      "Physics-Aware Gating",
+      "Benchmark HASTE",
+      "Hallucination Reduction"
+    ],
+    "relevance_score": 7.5,
+    "md_path": "data/2026/12/02/stem-active-abductive-reasoning-for-long-horizon-sparse-state-evolution-via-spat.md"
+  },
+  {
+    "arxiv_id": "2612.04258",
+    "version": 1,
+    "title": "Superlog Photon 1.0: Matching Frontier LLM Accuracy in Log Anomaly Detection at 65,000x Lower Latency on CPU",
+    "authors": [
+      "Arseniy Shishaev",
+      "Nicolò Magnante"
+    ],
+    "author_count": 2,
+    "categories": [
+      "cs.LG"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.04258",
+    "pdf_url": "https://arxiv.org/pdf/2612.04258v1",
+    "github_url": "https://github.com/superloglabs/photon",
+    "published": "2026-12-02",
+    "tags": [
+      "日志异常检测",
+      "LLM Agent",
+      "两阶段诊断",
+      "在线自适应",
+      "CPU高效推理",
+      "零样本迁移",
+      "工业故障诊断",
+      "证据路由",
+      "反馈优化"
+    ],
+    "relevance_score": 7.5,
+    "md_path": "data/2026/12/02/superlog-photon-10-matching-frontier-llm-accuracy-in-log-anomaly-detection-at-65.md"
+  },
+  {
+    "arxiv_id": "2612.03043",
+    "version": 1,
+    "title": "Axolotl: Generation of Area Forecast Discussions From AI Weather Models",
+    "authors": [
+      "Aristeidis Panos",
+      "John Bronskill",
+      "Rupert Menneer",
+      "Cristiana Diaconu",
+      "Aliaksandra Shysheya"
+    ],
+    "author_count": 14,
+    "categories": [
+      "cs.LG",
+      "cs.CE"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.03043",
+    "pdf_url": "https://arxiv.org/pdf/2612.03043v1",
+    "github_url": "",
+    "published": "2026-12-02",
+    "tags": [
+      "LLM气象报告生成",
+      "潜空间接口",
+      "多变量时序语义化",
+      "AI气象模型",
+      "自然语言报告生成",
+      "参数高效微调",
+      "LLM-as-a-judge",
+      "领域文本生成"
+    ],
+    "relevance_score": 6.5,
+    "md_path": "data/2026/12/02/axolotl-generation-of-area-forecast-discussions-from-ai-weather-models.md"
+  }
+]
