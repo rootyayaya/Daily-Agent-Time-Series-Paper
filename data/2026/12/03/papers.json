@@ -1,0 +1,104 @@
+[
+  {
+    "arxiv_id": "2612.05082",
+    "version": 1,
+    "title": "LLMDP-U: Compiling LLM Reasoning into Persistent Time-Series Anomaly Detectors",
+    "authors": [
+      "Ziqi Zhu",
+      "Guanghui Wang",
+      "Zhihao Lin",
+      "Hao Huang",
+      "Bing Zhu"
+    ],
+    "author_count": 9,
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "stat.ML"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.05082",
+    "pdf_url": "https://arxiv.org/pdf/2612.05082v1",
+    "github_url": "",
+    "published": "2026-12-03",
+    "tags": [
+      "LLM-as-compiler",
+      "时间序列异常检测",
+      "程序合成",
+      "可解释诊断",
+      "无监督异常检测",
+      "TSB-AD-U",
+      "持久化检测器",
+      "LLM推理编译",
+      "数值接口",
+      "统计剖面",
+      "免标签融合",
+      "可检查工件"
+    ],
+    "relevance_score": 8.5,
+    "md_path": "data/2026/12/03/llmdp-u-compiling-llm-reasoning-into-persistent-time-series-anomaly-detectors.md"
+  },
+  {
+    "arxiv_id": "2612.05633",
+    "version": 1,
+    "title": "An Evaluation Framework for Agentic AI in Manufacturing Standard Operation and Maintenance Procedures",
+    "authors": [
+      "Anastasios Koukas",
+      "Shaina Raza",
+      "Laura Maruster",
+      "Christos Emmanouilidis"
+    ],
+    "author_count": 4,
+    "categories": [
+      "cs.AI"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.05633",
+    "pdf_url": "https://arxiv.org/pdf/2612.05633v1",
+    "github_url": "",
+    "published": "2026-12-03",
+    "tags": [
+      "Agentic AI",
+      "工业维护",
+      "标准操作程序",
+      "评估框架",
+      "感知-规划-行动-反思",
+      "制造决策",
+      "可追溯诊断链"
+    ],
+    "relevance_score": 7.5,
+    "md_path": "data/2026/12/03/an-evaluation-framework-for-agentic-ai-in-manufacturing-standard-operation-and-m.md"
+  },
+  {
+    "arxiv_id": "2612.04820",
+    "version": 1,
+    "title": "MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data",
+    "authors": [
+      "Xiaotong Yu",
+      "Joshua Y. Kim",
+      "HaeJin Lee",
+      "Xumou Zhang",
+      "Corinne Caillaud"
+    ],
+    "author_count": 6,
+    "categories": [
+      "cs.AI",
+      "cs.HC",
+      "cs.MA"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.04820",
+    "pdf_url": "https://arxiv.org/pdf/2612.04820v1",
+    "github_url": "",
+    "published": "2026-12-03",
+    "tags": [
+      "多智能体LLM",
+      "可穿戴时序数据",
+      "个性化报告生成",
+      "XAI时序智能体",
+      "自然语言报告",
+      "健康行为推荐",
+      "时序模式解释",
+      "多模态上下文融合"
+    ],
+    "relevance_score": 7.5,
+    "md_path": "data/2026/12/03/marpa-a-multi-agent-large-language-model-framework-grounding-personalised-physic.md"
+  }
+]

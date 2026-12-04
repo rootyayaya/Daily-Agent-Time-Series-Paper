@@ -2,16 +2,17 @@
 
 每日 arXiv 时序智能体论文自动摘要 | Daily Agentic Time Series Paper Summaries
 
-## 2026-12-02 (3 篇)
+## 2026-12-03 (3 篇)
 
-### 核心推荐 (0 篇)
-
-暂无。
-
-### 可借鉴论文 (3 篇)
+### 核心推荐 (1 篇)
 
 | 分数 | 论文 | 标签 |
 |:----:|------|------|
-| 7.5 | [STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio-Temporal Episodic Memory](https://arxiv.org/abs/2612.03803) | Agentic Time Series, Spatio-Temporal Episodic Memory, Abductive Reasoning |
-| 7.5 | [Superlog Photon 1.0: Matching Frontier LLM Accuracy in Log Anomaly Detection at 65,000x Lower Latency on CPU](https://arxiv.org/abs/2612.04258) [[Code](https://github.com/superloglabs/photon)] | 日志异常检测, LLM Agent, 两阶段诊断 |
-| 6.5 | [Axolotl: Generation of Area Forecast Discussions From AI Weather Models](https://arxiv.org/abs/2612.03043) | LLM气象报告生成, 潜空间接口, 多变量时序语义化 |
+| 8.5 | [LLMDP-U: Compiling LLM Reasoning into Persistent Time-Series Anomaly Detectors](https://arxiv.org/abs/2612.05082) | LLM-as-compiler, 时间序列异常检测, 程序合成 |
+
+### 可借鉴论文 (2 篇)
+
+| 分数 | 论文 | 标签 |
+|:----:|------|------|
+| 7.5 | [An Evaluation Framework for Agentic AI in Manufacturing Standard Operation and Maintenance Procedures](https://arxiv.org/abs/2612.05633) | Agentic AI, 工业维护, 标准操作程序 |
+| 7.5 | [MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data](https://arxiv.org/abs/2612.04820) | 多智能体LLM, 可穿戴时序数据, 个性化报告生成 |
