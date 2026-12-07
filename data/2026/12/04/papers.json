@@ -1,0 +1,69 @@
+[
+  {
+    "arxiv_id": "2612.07372",
+    "version": 1,
+    "title": "Beyond Brute-Force AutoML: An AI-Driven Autonomous Method for Time-Series Model Discovery",
+    "authors": [
+      "Kumar Saurabh",
+      "Debapriya Das",
+      "Rahul Kumar Singh",
+      "Shanti Swarup Nayak",
+      "Kumarjit Pathak"
+    ],
+    "author_count": 5,
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.07372",
+    "pdf_url": "https://arxiv.org/pdf/2612.07372v1",
+    "github_url": "",
+    "published": "2026-12-04",
+    "tags": [
+      "LLM-driven AutoML",
+      "时间序列预测",
+      "自主实验循环",
+      "模型发现",
+      "M5竞赛",
+      "梯度提升",
+      "特征工程",
+      "实验日志",
+      "测量门控迭代"
+    ],
+    "relevance_score": 7.5,
+    "md_path": "data/2026/12/04/beyond-brute-force-automl-an-ai-driven-autonomous-method-for-time-series-model-d.md"
+  },
+  {
+    "arxiv_id": "2612.07602",
+    "version": 1,
+    "title": "RuleCast: Translating Language-Model Judgments of Real-World Rules into Time Series Foundation Models",
+    "authors": [
+      "Xihao Piao",
+      "Zheng Chen",
+      "Yasuko Matsubara",
+      "Yasushi Sakurai"
+    ],
+    "author_count": 4,
+    "categories": [
+      "cs.AI"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.07602",
+    "pdf_url": "https://arxiv.org/pdf/2612.07602v1",
+    "github_url": "",
+    "published": "2026-12-04",
+    "tags": [
+      "LLM judgment",
+      "time series foundation model",
+      "rule translation",
+      "forecasting",
+      "backtest gating",
+      "language model",
+      "frozen model interface",
+      "covariate effect",
+      "quantile loss",
+      "fev-bench"
+    ],
+    "relevance_score": 7.5,
+    "md_path": "data/2026/12/04/rulecast-translating-language-model-judgments-of-real-world-rules-into-time-seri.md"
+  }
+]
