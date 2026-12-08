@@ -2,7 +2,7 @@
 
 每日 arXiv 时序智能体论文自动摘要 | Daily Agentic Time Series Paper Summaries
 
-## 2026-12-04 (2 篇)
+## 2026-12-07 (2 篇)
 
 ### 核心推荐 (0 篇)
 
@@ -12,5 +12,5 @@
 
 | 分数 | 论文 | 标签 |
 |:----:|------|------|
-| 7.5 | [Beyond Brute-Force AutoML: An AI-Driven Autonomous Method for Time-Series Model Discovery](https://arxiv.org/abs/2612.07372) | LLM-driven AutoML, 时间序列预测, 自主实验循环 |
-| 7.5 | [RuleCast: Translating Language-Model Judgments of Real-World Rules into Time Series Foundation Models](https://arxiv.org/abs/2612.07602) | LLM judgment, time series foundation model, rule translation |
+| 7.5 | [TRACE: Training-Free Visual Anomaly Detection and Root-Cause Explanation for Multivariate Time Series](https://arxiv.org/abs/2612.10987) | 多变量时间序列异常检测, 根因解释, 视觉基础模型 |
+| 7.5 | [Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs](https://arxiv.org/abs/2612.11187) | LLM Agent, 权重编辑, 物理引导 |

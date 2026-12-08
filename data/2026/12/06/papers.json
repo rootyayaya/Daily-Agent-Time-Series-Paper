@@ -1,0 +1,68 @@
+[
+  {
+    "arxiv_id": "2612.09949",
+    "version": 1,
+    "title": "RECAST: Context-Aware Forecast Revision via Large Language Models",
+    "authors": [
+      "Xiyuan Zhang",
+      "Boran Han",
+      "Zhen Han",
+      "Abdul Fatir Ansari",
+      "Andreas Auer"
+    ],
+    "author_count": 11,
+    "categories": [
+      "cs.CL"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.09949",
+    "pdf_url": "https://arxiv.org/pdf/2612.09949v1",
+    "github_url": "",
+    "published": "2026-12-06",
+    "tags": [
+      "LLM增强时序预测",
+      "时序基础模型",
+      "多模态时序预测",
+      "上下文感知预测修订",
+      "LLM与TSFM协作",
+      "文本上下文融合",
+      "预测修订",
+      "基准评测"
+    ],
+    "relevance_score": 7.5,
+    "md_path": "data/2026/12/06/recast-context-aware-forecast-revision-via-large-language-models.md"
+  },
+  {
+    "arxiv_id": "2612.10029",
+    "version": 1,
+    "title": "What questions can your data answer? Evidence-Grounded Question-Answer Datasets from Process Records",
+    "authors": [
+      "Ashraf Abdul-Muumin",
+      "Himanshu Tripathi",
+      "Aniruddha Chattopadhyay",
+      "Md Erfan",
+      "Ahmed Ryan"
+    ],
+    "author_count": 10,
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.10029",
+    "pdf_url": "https://arxiv.org/pdf/2612.10029v1",
+    "github_url": "https://github.com/chirix33/traceforge",
+    "published": "2026-12-06",
+    "tags": [
+      "时序问答数据集",
+      "证据溯源",
+      "过程记录",
+      "事件日志",
+      "可验证问答",
+      "人类审核",
+      "时间推理",
+      "LLM评估",
+      "工业传感器解释"
+    ],
+    "relevance_score": 6.5,
+    "md_path": "data/2026/12/06/what-questions-can-your-data-answer-evidence-grounded-question-answer-datasets-f.md"
+  }
+]

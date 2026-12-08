@@ -1,0 +1,164 @@
+[
+  {
+    "arxiv_id": "2612.08456",
+    "version": 1,
+    "title": "Chatting with the Earth: Seismic Data Processing via Multimodal Time-Series Language Models",
+    "authors": [
+      "Salvador E. Blanco",
+      "Jingxiao Liu",
+      "S. Mostafa Mousavi"
+    ],
+    "author_count": 3,
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "physics.geo-ph"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.08456",
+    "pdf_url": "https://arxiv.org/pdf/2612.08456v1",
+    "github_url": "",
+    "published": "2026-12-05",
+    "tags": [
+      "多模态时间序列语言模型",
+      "地震数据处理",
+      "思维链推理",
+      "可解释性",
+      "故障诊断",
+      "参数高效微调",
+      "软提示"
+    ],
+    "relevance_score": 8.5,
+    "md_path": "data/2026/12/05/chatting-with-the-earth-seismic-data-processing-via-multimodal-time-series-langu.md"
+  },
+  {
+    "arxiv_id": "2612.08834",
+    "version": 1,
+    "title": "QuantCrew: Multi-Agent Replication and Claim Verification in Quantitative Finance",
+    "authors": [
+      "Deying Song",
+      "Xueying Ding"
+    ],
+    "author_count": 2,
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.08834",
+    "pdf_url": "https://arxiv.org/pdf/2612.08834v1",
+    "github_url": "",
+    "published": "2026-12-05",
+    "tags": [
+      "multi-agent",
+      "claim verification",
+      "time-indexed data",
+      "quantitative finance",
+      "replication",
+      "role separation",
+      "temporal leakage",
+      "auditable workflow",
+      "LLM agent",
+      "empirical validation"
+    ],
+    "relevance_score": 7.5,
+    "md_path": "data/2026/12/05/quantcrew-multi-agent-replication-and-claim-verification-in-quantitative-finance.md"
+  },
+  {
+    "arxiv_id": "2612.09022",
+    "version": 1,
+    "title": "From PDF drilling reports to a trusted database: stage-by-stage evaluation of local language models against sensor records and engineer labels",
+    "authors": [
+      "Hamed Sahebi",
+      "Dan Sui"
+    ],
+    "author_count": 2,
+    "categories": [
+      "cs.CL"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.09022",
+    "pdf_url": "https://arxiv.org/pdf/2612.09022v1",
+    "github_url": "https://github.com/hamedsahebi/forge-drilling-llm",
+    "published": "2026-12-05",
+    "tags": [
+      "LLM for document extraction",
+      "PDF to database pipeline",
+      "drilling reports",
+      "sensor records",
+      "tool-using agent",
+      "local language models",
+      "stage-by-stage evaluation",
+      "trust verdict",
+      "industrial data",
+      "time series cross-validation"
+    ],
+    "relevance_score": 6.5,
+    "md_path": "data/2026/12/05/from-pdf-drilling-reports-to-a-trusted-database-stage-by-stage-evaluation-of-loc.md"
+  },
+  {
+    "arxiv_id": "2612.08550",
+    "version": 1,
+    "title": "FinAuditor: A Proactive Traceable Auditor for Assessing Financial Decision Credibility and Report Quality",
+    "authors": [
+      "Tianshi Cai",
+      "Zimu Wang",
+      "Xueqing Peng",
+      "Sophia Ananiadou",
+      "Jiahuan Pei"
+    ],
+    "author_count": 5,
+    "categories": [
+      "cs.CL"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.08550",
+    "pdf_url": "https://arxiv.org/pdf/2612.08550v1",
+    "github_url": "",
+    "published": "2026-12-05",
+    "tags": [
+      "LLM-as-a-Judge",
+      "Agentic Auditor",
+      "Tool-Augmented Verification",
+      "Traceable Decision-Making",
+      "Financial Report Assessment",
+      "Evidence Seeking",
+      "Reasoning Loop",
+      "Structured Trails",
+      "Time Series Analysis (Historical Price)",
+      "Code Interpreter",
+      "Semantic Search",
+      "Web Search"
+    ],
+    "relevance_score": 6.5,
+    "md_path": "data/2026/12/05/finauditor-a-proactive-traceable-auditor-for-assessing-financial-decision-credib.md"
+  },
+  {
+    "arxiv_id": "2612.08526",
+    "version": 1,
+    "title": "A Neuro-Symbolic Temporal Reasoning Framework for Multivariate Healthcare Time-Series Data",
+    "authors": [
+      "Hugues Leger",
+      "Giovani R. Abuaitah"
+    ],
+    "author_count": 2,
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.08526",
+    "pdf_url": "https://arxiv.org/pdf/2612.08526v1",
+    "github_url": "",
+    "published": "2026-12-05",
+    "tags": [
+      "神经符号时序推理",
+      "多变量医疗时间序列",
+      "异常检测",
+      "可解释性",
+      "符号规则推理",
+      "患者个性化阈值",
+      "特征归因",
+      "BiLSTM自编码器",
+      "MIMIC-IV",
+      "医疗事件识别"
+    ],
+    "relevance_score": 6.5,
+    "md_path": "data/2026/12/05/a-neuro-symbolic-temporal-reasoning-framework-for-multivariate-healthcare-time-s.md"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "arxiv_id": "2612.10987",
+    "version": 1,
+    "title": "TRACE: Training-Free Visual Anomaly Detection and Root-Cause Explanation for Multivariate Time Series",
+    "authors": [
+      "Shashank Mishra",
+      "Anasuya Chattopadhyay",
+      "Hans Schotten",
+      "Didier Stricker",
+      "Jason Rambach"
+    ],
+    "author_count": 5,
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.10987",
+    "pdf_url": "https://arxiv.org/pdf/2612.10987v1",
+    "github_url": "",
+    "published": "2026-12-07",
+    "tags": [
+      "多变量时间序列异常检测",
+      "根因解释",
+      "视觉基础模型",
+      "视觉语言模型",
+      "免训练",
+      "依赖感知轨迹渲染",
+      "工业故障诊断",
+      "可解释时序诊断"
+    ],
+    "relevance_score": 7.5,
+    "md_path": "data/2026/12/07/trace-training-free-visual-anomaly-detection-and-root-cause-explanation-for-mult.md"
+  },
+  {
+    "arxiv_id": "2612.11187",
+    "version": 1,
+    "title": "Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs",
+    "authors": [
+      "Xiang Zheng",
+      "Ning Xu"
+    ],
+    "author_count": 2,
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "physics.ao-ph"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.11187",
+    "pdf_url": "https://arxiv.org/pdf/2612.11187v1",
+    "github_url": "",
+    "published": "2026-12-07",
+    "tags": [
+      "LLM Agent",
+      "权重编辑",
+      "物理引导",
+      "动力学不匹配",
+      "AI天气模型",
+      "无反向传播",
+      "线性探针",
+      "前向扰动",
+      "稳定滚动",
+      "气候误差",
+      "风暴路径方差",
+      "ERA5",
+      "WeatherBench 2",
+      "模型修复",
+      "智能体工作流"
+    ],
+    "relevance_score": 7.5,
+    "md_path": "data/2026/12/07/physics-guided-mechanistic-weight-editing-resolving-dynamical-mismatches-in-ai-w.md"
+  }
+]
