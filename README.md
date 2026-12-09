@@ -2,15 +2,15 @@
 
 每日 arXiv 时序智能体论文自动摘要 | Daily Agentic Time Series Paper Summaries
 
-## 2026-12-07 (2 篇)
+## 2026-12-08 (2 篇)
 
-### 核心推荐 (0 篇)
-
-暂无。
-
-### 可借鉴论文 (2 篇)
+### 核心推荐 (2 篇)
 
 | 分数 | 论文 | 标签 |
 |:----:|------|------|
-| 7.5 | [TRACE: Training-Free Visual Anomaly Detection and Root-Cause Explanation for Multivariate Time Series](https://arxiv.org/abs/2612.10987) | 多变量时间序列异常检测, 根因解释, 视觉基础模型 |
-| 7.5 | [Physics-guided mechanistic weight editing: Resolving dynamical mismatches in AI weather models with LLMs](https://arxiv.org/abs/2612.11187) | LLM Agent, 权重编辑, 物理引导 |
+| 8.5 | [Evidence-State-Guided LLM Agent for Planetary Gear Fault Diagnosis](https://arxiv.org/abs/2612.13230) [[Code](https://github.com/AnziiLuo/PlanetGearDiag-Agent)] | LLM Agent, 工业故障诊断, 证据状态 |
+| 8.5 | [Vista: A Detect-then-Verify Framework for Zero-Shot Multivariate Time Series Anomaly Detection](https://arxiv.org/abs/2612.12423) | Agentic Time Series, 零样本异常检测, LLM验证 |
+
+### 可借鉴论文 (0 篇)
+
+暂无。
