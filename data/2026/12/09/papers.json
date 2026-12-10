@@ -1,0 +1,130 @@
+[
+  {
+    "arxiv_id": "2612.14756",
+    "version": 1,
+    "title": "Data-Driven Diagnosis Model Learning through Discretization and Dependency Extraction",
+    "authors": [
+      "Lukas Moddemann",
+      "Alexander Diedrich",
+      "Ingo Pill",
+      "Henrik Sebastian Steude",
+      "Oliver Niggemann"
+    ],
+    "author_count": 5,
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.14756",
+    "pdf_url": "https://arxiv.org/pdf/2612.14756v1",
+    "github_url": "",
+    "published": "2026-12-09",
+    "tags": [
+      "时间序列离散化",
+      "异常检测",
+      "可解释性",
+      "根因诊断",
+      "依赖提取",
+      "符号推理",
+      "工业CPS",
+      "TimeSHAP",
+      "无监督诊断模型学习"
+    ],
+    "relevance_score": 7.5,
+    "md_path": "data/2026/12/09/data-driven-diagnosis-model-learning-through-discretization-and-dependency-extra.md"
+  },
+  {
+    "arxiv_id": "2612.14346",
+    "version": 1,
+    "title": "Talking to Your Home's Data: Label-Free Question Answering over Ambient Sensor Data with HomeAsk",
+    "authors": [
+      "Alexander Karpekov",
+      "Sourish Gunesh Dhekane",
+      "Mengyu Yang",
+      "Sonia Chernova",
+      "Thomas Plötz"
+    ],
+    "author_count": 5,
+    "categories": [
+      "cs.HC",
+      "cs.AI"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.14346",
+    "pdf_url": "https://arxiv.org/pdf/2612.14346v1",
+    "github_url": "",
+    "published": "2026-12-09",
+    "tags": [
+      "LLM规划器",
+      "自然语言问答",
+      "环境传感器",
+      "无标注时序检索",
+      "视觉-语言对齐迁移",
+      "确定性统计工具调用",
+      "可观测性判定",
+      "智能家居行为分析",
+      "时序语义接地",
+      "证据约束报告生成"
+    ],
+    "relevance_score": 7.5,
+    "md_path": "data/2026/12/09/talking-to-your-homes-data-label-free-question-answering-over-ambient-sensor-dat.md"
+  },
+  {
+    "arxiv_id": "2612.15411",
+    "version": 1,
+    "title": "From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
+    "authors": [
+      "Sourish Dey"
+    ],
+    "author_count": 1,
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.15411",
+    "pdf_url": "https://arxiv.org/pdf/2612.15411v1",
+    "github_url": "",
+    "published": "2026-12-09",
+    "tags": [
+      "LLM Agent",
+      "因果推断",
+      "对话式决策支持",
+      "工具调用",
+      "评估方法",
+      "零售分析",
+      "可解释性"
+    ],
+    "relevance_score": 6.5,
+    "md_path": "data/2026/12/09/from-predicting-to-decidinga-causal-agentic-framework-for-conversational-interve.md"
+  },
+  {
+    "arxiv_id": "2612.14245",
+    "version": 1,
+    "title": "ATLAS: Agentic Template-Centric Log Search for Interactive Root Cause Analysis",
+    "authors": [
+      "Sayantan Pal",
+      "Arpit Mittal",
+      "Hezhi Xie",
+      "Ayush Kumar",
+      "Sean Noh"
+    ],
+    "author_count": 11,
+    "categories": [
+      "cs.AI"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.14245",
+    "pdf_url": "https://arxiv.org/pdf/2612.14245v1",
+    "github_url": "",
+    "published": "2026-12-09",
+    "tags": [
+      "日志检索",
+      "模板中心",
+      "Agentic 检索",
+      "根因分析",
+      "对比学习编码器",
+      "工业部署",
+      "基准数据集"
+    ],
+    "relevance_score": 6.5,
+    "md_path": "data/2026/12/09/atlas-agentic-template-centric-log-search-for-interactive-root-cause-analysis.md"
+  }
+]
