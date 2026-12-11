@@ -1,0 +1,36 @@
+[
+  {
+    "arxiv_id": "2612.16954",
+    "version": 1,
+    "title": "WindSage: An Agentic Sequential Expert Fusion Framework for Wind Power Forecasting under Extreme Weather",
+    "authors": [
+      "Wuyang Zhang",
+      "Xiaoning Yu",
+      "Jiahui Huang",
+      "Qi Wang",
+      "Hongwei Zhao"
+    ],
+    "author_count": 7,
+    "categories": [
+      "cs.AI"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.16954",
+    "pdf_url": "https://arxiv.org/pdf/2612.16954v1",
+    "github_url": "",
+    "published": "2026-12-10",
+    "tags": [
+      "Agentic Time Series",
+      "LLM Agent",
+      "Tool Use",
+      "Expert Fusion",
+      "Wind Power Forecasting",
+      "Sequential Decision Making",
+      "Memory Retrieval",
+      "Self-Refinement",
+      "Extreme Weather",
+      "Industrial Application"
+    ],
+    "relevance_score": 8.5,
+    "md_path": "data/2026/12/10/windsage-an-agentic-sequential-expert-fusion-framework-for-wind-power-forecastin.md"
+  }
+]
