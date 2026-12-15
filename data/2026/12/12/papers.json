@@ -1,0 +1,35 @@
+[
+  {
+    "arxiv_id": "2612.19555",
+    "version": 1,
+    "title": "A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing",
+    "authors": [
+      "Koushik Ghosh",
+      "Avishek Arora",
+      "Crispin Velez",
+      "Neelima Reddy",
+      "Hafizul Adli Bin Juraimi"
+    ],
+    "author_count": 6,
+    "categories": [
+      "cs.AI",
+      "cs.MA"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.19555",
+    "pdf_url": "https://arxiv.org/pdf/2612.19555v1",
+    "github_url": "",
+    "published": "2026-12-12",
+    "tags": [
+      "Agentic Time Series",
+      "Root Cause Analysis",
+      "Multi-Agent System",
+      "Prover-Verifier",
+      "Semiconductor Manufacturing",
+      "Statistical Verification",
+      "Auditable AI",
+      "LLM Agent Workflow"
+    ],
+    "relevance_score": 8.5,
+    "md_path": "data/2026/12/12/a-multi-agent-prover-verifier-framework-for-root-cause-analysis-in-semiconductor.md"
+  }
+]
