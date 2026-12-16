@@ -2,14 +2,17 @@
 
 每日 arXiv 时序智能体论文自动摘要 | Daily Agentic Time Series Paper Summaries
 
-## 2026-12-12 (1 篇)
+## 2026-12-15 (3 篇)
 
 ### 核心推荐 (1 篇)
 
 | 分数 | 论文 | 标签 |
 |:----:|------|------|
-| 8.5 | [A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing](https://arxiv.org/abs/2612.19555) | Agentic Time Series, Root Cause Analysis, Multi-Agent System |
+| 8.5 | [Testable knowledge from past evaluations guides anomaly detector selection across processes](https://arxiv.org/abs/2612.24635) | Agentic Time Series, 模型选择, 可追溯知识库 |
 
-### 可借鉴论文 (0 篇)
+### 可借鉴论文 (2 篇)
 
-暂无。
+| 分数 | 论文 | 标签 |
+|:----:|------|------|
+| 7.5 | [An LLM agent harness for plan-execution question answering in STEP-NC-based CNC machining](https://arxiv.org/abs/2612.24264) | LLM Agent, Tool Calling, Evidence Routing |
+| 6.5 | [Advise, Execute, Verify: Pairing Industrial Agents with Exact Solvers Under Drift](https://arxiv.org/abs/2612.23805) | LLM Agent, 工业智能体, 工具调用 |
