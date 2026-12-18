@@ -1,0 +1,109 @@
+[
+  {
+    "arxiv_id": "2612.28117",
+    "version": 1,
+    "title": "RootReasoner: Root Cause Analysis with Self-Rectified LLMs",
+    "authors": [
+      "Pengcheng Zhang",
+      "Hui He",
+      "Yi Zhang",
+      "David Lo",
+      "Debin Gao"
+    ],
+    "author_count": 6,
+    "categories": [
+      "cs.AI"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.28117",
+    "pdf_url": "https://arxiv.org/pdf/2612.28117v1",
+    "github_url": "",
+    "published": "2026-12-17",
+    "tags": [
+      "Root Cause Analysis",
+      "LLM Reasoning",
+      "Chain-of-Thought",
+      "Self-Rectification",
+      "Telemetry Analysis",
+      "Failure Diagnosis",
+      "Heterogeneous Multi-Source Data",
+      "Long Temporal Horizon",
+      "Diagnostic Evidence Integration",
+      "Self-Evolution",
+      "Token-Level Optimization",
+      "Industrial Fault Diagnosis"
+    ],
+    "relevance_score": 8.5,
+    "md_path": "data/2026/12/17/rootreasoner-root-cause-analysis-with-self-rectified-llms.md"
+  },
+  {
+    "arxiv_id": "2612.29327",
+    "version": 1,
+    "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+    "authors": [
+      "Sambal Shikhar",
+      "Lee Ming Xiang",
+      "Zhaksylyk Kabashev",
+      "Jean Lahoud",
+      "Sandesh Bharadwaj"
+    ],
+    "author_count": 11,
+    "categories": [
+      "cs.CL"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.29327",
+    "pdf_url": "https://arxiv.org/pdf/2612.29327v1",
+    "github_url": "",
+    "published": "2026-12-17",
+    "tags": [
+      "LLM for Time Series",
+      "Multivariate Time Series",
+      "Domain-Specialized LLM",
+      "Time Series Report Generation",
+      "Semantic Description",
+      "Expert-Reviewed Benchmark",
+      "Post-training (DPO/GRPO)",
+      "Inference-time Optimization",
+      "Industrial Sensor Interpretation",
+      "Feature Selection",
+      "Structured Context Construction",
+      "Petrophysics",
+      "Well-Log Interpretation"
+    ],
+    "relevance_score": 8.5,
+    "md_path": "data/2026/12/17/expert-reviewed-benchmark-and-domain-specialized-llm-for-subsurface-well-log-int.md"
+  },
+  {
+    "arxiv_id": "2612.27764",
+    "version": 1,
+    "title": "Causal Health Agent: From Wearable Sensor Anomalies to Evidence-Grounded Explanations",
+    "authors": [
+      "Farnaz Sadat Mirnezami",
+      "Heidar Davoudi",
+      "Ali Neshati"
+    ],
+    "author_count": 3,
+    "categories": [
+      "cs.AI",
+      "cs.HC",
+      "cs.LG"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.27764",
+    "pdf_url": "https://arxiv.org/pdf/2612.27764v1",
+    "github_url": "",
+    "published": "2026-12-17",
+    "tags": [
+      "Agentic Time Series",
+      "可穿戴传感器异常检测",
+      "因果推断",
+      "证据路由",
+      "自然语言报告生成",
+      "LLM健康解释",
+      "RAG",
+      "可解释诊断",
+      "医疗证据验证",
+      "时序异常解释"
+    ],
+    "relevance_score": 8.5,
+    "md_path": "data/2026/12/17/causal-health-agent-from-wearable-sensor-anomalies-to-evidence-grounded-explanat.md"
+  }
+]
