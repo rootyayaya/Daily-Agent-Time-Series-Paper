@@ -1,0 +1,36 @@
+[
+  {
+    "arxiv_id": "2612.30525",
+    "version": 1,
+    "title": "R$^2$-Transfer: Evidence-Grounded Verbal Reflection for Cross-City Few-Shot Forecasting",
+    "authors": [
+      "Haichen Lyu",
+      "Tong Li",
+      "Bo Liu",
+      "Lik-Hang Lee",
+      "Ning Yang"
+    ],
+    "author_count": 8,
+    "categories": [
+      "cs.CL"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.30525",
+    "pdf_url": "https://arxiv.org/pdf/2612.30525v1",
+    "github_url": "",
+    "published": "2026-12-18",
+    "tags": [
+      "verbal reflection",
+      "evidence grounding",
+      "few-shot forecasting",
+      "cross-city spatio-temporal",
+      "LLM agent",
+      "memory",
+      "reasoning traces",
+      "self-evolution",
+      "prompt refinement",
+      "rollback"
+    ],
+    "relevance_score": 7.5,
+    "md_path": "data/2026/12/18/r2-transfer-evidence-grounded-verbal-reflection-for-cross-city-few-shot-forecast.md"
+  }
+]
