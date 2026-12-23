@@ -1,0 +1,99 @@
+[
+  {
+    "arxiv_id": "2612.37361",
+    "version": 1,
+    "title": "StateBundle: Cause-Centered Evidence Selection for Agentic Data-Center Operations",
+    "authors": [
+      "Chen Zhao",
+      "Mengyuan Yu",
+      "Fan Yang",
+      "Ziren Gong",
+      "Daniele Bonacorsi"
+    ],
+    "author_count": 5,
+    "categories": [
+      "cs.AI"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.37361",
+    "pdf_url": "https://arxiv.org/pdf/2612.37361v1",
+    "github_url": "",
+    "published": "2026-12-22",
+    "tags": [
+      "Agentic Time Series",
+      "证据选择",
+      "根因分析",
+      "故障诊断",
+      "数据中心运维",
+      "多模态对齐",
+      "层级监督",
+      "基准测试",
+      "LLM Agent",
+      "遥测数据"
+    ],
+    "relevance_score": 7.5,
+    "md_path": "data/2026/12/22/statebundle-cause-centered-evidence-selection-for-agentic-data-center-operations.md"
+  },
+  {
+    "arxiv_id": "2612.36676",
+    "version": 1,
+    "title": "GubRAG: Graph-Unified Bridge for Retrieval-Augmented Generation in Process Industry Settings",
+    "authors": [
+      "Zahra Bayramli",
+      "Elvin Mammadov",
+      "Ilhama Novruzova",
+      "Kamila Aliyeva",
+      "Mirakram Aghalarov"
+    ],
+    "author_count": 5,
+    "categories": [
+      "cs.AI"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.36676",
+    "pdf_url": "https://arxiv.org/pdf/2612.36676v1",
+    "github_url": "",
+    "published": "2026-12-22",
+    "tags": [
+      "RAG",
+      "知识图谱",
+      "过程工业",
+      "智能体工作流",
+      "问答系统",
+      "结构化检索",
+      "工业诊断"
+    ],
+    "relevance_score": 6.5,
+    "md_path": "data/2026/12/22/gubrag-graph-unified-bridge-for-retrieval-augmented-generation-in-process-indust.md"
+  },
+  {
+    "arxiv_id": "2612.36222",
+    "version": 1,
+    "title": "Intent2Query: From Natural Language Intent to Executable Spatiotemporal Queries for Multi-Agent Trajectory Retrieval",
+    "authors": [
+      "Xia Wang",
+      "Ziyan An",
+      "Meiyi Ma",
+      "Jonathan Sprinkle"
+    ],
+    "author_count": 4,
+    "categories": [
+      "cs.AI"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.36222",
+    "pdf_url": "https://arxiv.org/pdf/2612.36222v1",
+    "github_url": "https://github.com/Summer72Wang/Intent2Query",
+    "published": "2026-12-22",
+    "tags": [
+      "自然语言意图解析",
+      "时空查询语言",
+      "信号时序逻辑",
+      "多智能体轨迹检索",
+      "形式化验证",
+      "LLM程序合成",
+      "语义接地",
+      "可执行查询生成",
+      "驾驶数据分析"
+    ],
+    "relevance_score": 6.5,
+    "md_path": "data/2026/12/22/intent2query-from-natural-language-intent-to-executable-spatiotemporal-queries-f.md"
+  }
+]
