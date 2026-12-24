@@ -1,0 +1,35 @@
+[
+  {
+    "arxiv_id": "2612.39630",
+    "version": 1,
+    "title": "Finding the Zeitgeist in Time Series Foundation Models",
+    "authors": [
+      "Felix Divo",
+      "Paul Rabich",
+      "Maurice Kraus",
+      "Ruben Härle",
+      "Simon Kohaut"
+    ],
+    "author_count": 8,
+    "categories": [
+      "cs.LG"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.39630",
+    "pdf_url": "https://arxiv.org/pdf/2612.39630v1",
+    "github_url": "",
+    "published": "2026-12-23",
+    "tags": [
+      "Time Series Foundation Models",
+      "Mechanistic Interpretability",
+      "Sparse Autoencoders",
+      "Feature Characterization",
+      "Automated Captioning",
+      "Semantic Description",
+      "Latent Feature Atlas",
+      "Model Steering",
+      "Unsupervised Interpretability"
+    ],
+    "relevance_score": 6.5,
+    "md_path": "data/2026/12/23/finding-the-zeitgeist-in-time-series-foundation-models.md"
+  }
+]
