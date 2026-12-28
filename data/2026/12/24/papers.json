@@ -1,0 +1,35 @@
+[
+  {
+    "arxiv_id": "2612.41219",
+    "version": 1,
+    "title": "MIF-Diag: LLM-based metric-log fusion for metrics-insufficient fault diagnosis in big-data platforms",
+    "authors": [
+      "Xuewei Chen",
+      "Gou Tan",
+      "Pengfei Chen"
+    ],
+    "author_count": 3,
+    "categories": [
+      "cs.SE",
+      "cs.AI"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.41219",
+    "pdf_url": "https://arxiv.org/pdf/2612.41219v1",
+    "github_url": "",
+    "published": "2026-12-24",
+    "tags": [
+      "LLM故障诊断",
+      "多模态融合",
+      "指标-日志融合",
+      "大数据平台",
+      "时序异常诊断",
+      "参数高效微调",
+      "DoRA适配器",
+      "特征token化",
+      "工业故障诊断",
+      "可解释诊断"
+    ],
+    "relevance_score": 7.5,
+    "md_path": "data/2026/12/24/mif-diag-llm-based-metric-log-fusion-for-metrics-insufficient-fault-diagnosis-in.md"
+  }
+]

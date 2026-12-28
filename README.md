@@ -2,7 +2,7 @@
 
 每日 arXiv 时序智能体论文自动摘要 | Daily Agentic Time Series Paper Summaries
 
-## 2026-12-23 (1 篇)
+## 2026-12-24 (1 篇)
 
 ### 核心推荐 (0 篇)
 
@@ -12,4 +12,4 @@
 
 | 分数 | 论文 | 标签 |
 |:----:|------|------|
-| 6.5 | [Finding the Zeitgeist in Time Series Foundation Models](https://arxiv.org/abs/2612.39630) | Time Series Foundation Models, Mechanistic Interpretability, Sparse Autoencoders |
+| 7.5 | [MIF-Diag: LLM-based metric-log fusion for metrics-insufficient fault diagnosis in big-data platforms](https://arxiv.org/abs/2612.41219) | LLM故障诊断, 多模态融合, 指标-日志融合 |
