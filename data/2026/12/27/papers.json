@@ -1,0 +1,35 @@
+[
+  {
+    "arxiv_id": "2612.43594",
+    "version": 1,
+    "title": "Agentic Program Discovery with Local LLMs for Intermittent Spare-Part Demand Forecasting",
+    "authors": [
+      "Rafet Sifa",
+      "Thiago Bell",
+      "Tobias Deußer",
+      "David Berghaus"
+    ],
+    "author_count": 4,
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.43594",
+    "pdf_url": "https://arxiv.org/pdf/2612.43594v1",
+    "github_url": "",
+    "published": "2026-12-27",
+    "tags": [
+      "LLM Agent",
+      "程序发现",
+      "间歇性需求预测",
+      "备件需求",
+      "局部LLM",
+      "可读程序",
+      "预测规则生成",
+      "工业应用",
+      "评估方法"
+    ],
+    "relevance_score": 7.5,
+    "md_path": "data/2026/12/27/agentic-program-discovery-with-local-llms-for-intermittent-spare-part-demand-for.md"
+  }
+]

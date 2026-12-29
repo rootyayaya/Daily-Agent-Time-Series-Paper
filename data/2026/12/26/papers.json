@@ -1,0 +1,33 @@
+[
+  {
+    "arxiv_id": "2612.42518",
+    "version": 1,
+    "title": "CLEAR: Contextual Learning based Explanations for Anomaly Reasoning",
+    "authors": [
+      "Vikash Sharma",
+      "Mayank Jauhari",
+      "Vipul Joshi",
+      "Anurag Tripathi",
+      "Amir Raza"
+    ],
+    "author_count": 5,
+    "categories": [
+      "cs.LG"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.42518",
+    "pdf_url": "https://arxiv.org/pdf/2612.42518v1",
+    "github_url": "",
+    "published": "2026-12-26",
+    "tags": [
+      "可解释异常检测",
+      "LLM解释生成",
+      "对比学习",
+      "人类反馈微调",
+      "金融发票异常",
+      "模型无关框架",
+      "上下文语义解释"
+    ],
+    "relevance_score": 7.5,
+    "md_path": "data/2026/12/26/clear-contextual-learning-based-explanations-for-anomaly-reasoning.md"
+  }
+]

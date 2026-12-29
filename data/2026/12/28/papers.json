@@ -1,0 +1,161 @@
+[
+  {
+    "arxiv_id": "2612.44873",
+    "version": 1,
+    "title": "S2S-Tune: Bridging Numerical Closed-Loop Signals and Control Knowledge for Explainable Tuning of Model Reference Adaptive Control",
+    "authors": [
+      "Haoran Zhang",
+      "Jiaqi Yue",
+      "Chunhui Zhao"
+    ],
+    "author_count": 3,
+    "categories": [
+      "eess.SY"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.44873",
+    "pdf_url": "https://arxiv.org/pdf/2612.44873v1",
+    "github_url": "",
+    "published": "2026-12-28",
+    "tags": [
+      "时序语义报告生成",
+      "自然语言解释",
+      "LLM用于控制调参",
+      "RAG知识检索",
+      "可解释诊断",
+      "闭环信号分析",
+      "工业控制",
+      "证据路由",
+      "信号到语义"
+    ],
+    "relevance_score": 8.5,
+    "md_path": "data/2026/12/28/s2s-tune-bridging-numerical-closed-loop-signals-and-control-knowledge-for-explai.md"
+  },
+  {
+    "arxiv_id": "2612.44781",
+    "version": 1,
+    "title": "Towards Interoperable LLM-Driven Fault Diagnosis Using Asset Administration Shells in Industry 4.0",
+    "authors": [
+      "Hesam Rezaee Ahvanouee",
+      "Niloofar Jafarnia",
+      "Franz Christopher Kunze",
+      "Gianluca Manca",
+      "Alexander Fay"
+    ],
+    "author_count": 5,
+    "categories": [
+      "eess.SY"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.44781",
+    "pdf_url": "https://arxiv.org/pdf/2612.44781v1",
+    "github_url": "",
+    "published": "2026-12-28",
+    "tags": [
+      "LLM故障诊断",
+      "工业4.0",
+      "Asset Administration Shell",
+      "知识图谱",
+      "语义互操作性",
+      "可解释诊断",
+      "结构化诊断报告",
+      "语义验证",
+      "LLM模型选择",
+      "工业资产信息模型"
+    ],
+    "relevance_score": 7.5,
+    "md_path": "data/2026/12/28/towards-interoperable-llm-driven-fault-diagnosis-using-asset-administration-shel.md"
+  },
+  {
+    "arxiv_id": "2612.44949",
+    "version": 1,
+    "title": "Geospatial Observability for GeoAIOps: Integrating Time-Series Monitoring Infrastructure into Spatial Informatics",
+    "authors": [
+      "Taiping Liu",
+      "Kangyu Liang",
+      "Yifei Wang",
+      "Guiping Hu",
+      "Ziheng Sun"
+    ],
+    "author_count": 6,
+    "categories": [
+      "cs.AI"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.44949",
+    "pdf_url": "https://arxiv.org/pdf/2612.44949v1",
+    "github_url": "",
+    "published": "2026-12-28",
+    "tags": [
+      "geospatial observability",
+      "time-series monitoring",
+      "spatial-temporal data",
+      "LLM agent",
+      "evidence traceability",
+      "industrial monitoring",
+      "Prometheus",
+      "alerting rules",
+      "reproducible evidence",
+      "GeoAIOps"
+    ],
+    "relevance_score": 6.5,
+    "md_path": "data/2026/12/28/geospatial-observability-for-geoaiops-integrating-time-series-monitoring-infrast.md"
+  },
+  {
+    "arxiv_id": "2612.44468",
+    "version": 1,
+    "title": "Label-Efficient Semantic Annotation of Driving Behavior",
+    "authors": [
+      "Osho Osho",
+      "Suchetana Chakraborty"
+    ],
+    "author_count": 2,
+    "categories": [
+      "cs.LG",
+      "cs.IR"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.44468",
+    "pdf_url": "https://arxiv.org/pdf/2612.44468v1",
+    "github_url": "",
+    "published": "2026-12-28",
+    "tags": [
+      "semantic annotation",
+      "LLM reasoning",
+      "multivariate sensor streams",
+      "driving behavior",
+      "knowledge-guided",
+      "label-efficient",
+      "interpretable descriptors",
+      "human-in-the-loop"
+    ],
+    "relevance_score": 6.5,
+    "md_path": "data/2026/12/28/label-efficient-semantic-annotation-of-driving-behavior.md"
+  },
+  {
+    "arxiv_id": "2612.44281",
+    "version": 1,
+    "title": "Auto-Chroma: Automating the Design of Test-Time Time-Series Model Portfolios",
+    "authors": [
+      "Quang Truong",
+      "Jiliang Tang",
+      "Liang Wu"
+    ],
+    "author_count": 3,
+    "categories": [
+      "cs.AI"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.44281",
+    "pdf_url": "https://arxiv.org/pdf/2612.44281v1",
+    "github_url": "",
+    "published": "2026-12-28",
+    "tags": [
+      "Agentic Time Series",
+      "LLM Agent",
+      "Memory-Augmented Agent",
+      "Time Series Foundation Models",
+      "Model Portfolio Search",
+      "Time Series Forecasting",
+      "Model Selection",
+      "Automated Machine Learning"
+    ],
+    "relevance_score": 6.5,
+    "md_path": "data/2026/12/28/auto-chroma-automating-the-design-of-test-time-time-series-model-portfolios.md"
+  }
+]
