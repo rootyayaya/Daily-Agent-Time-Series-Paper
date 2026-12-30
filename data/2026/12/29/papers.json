@@ -1,0 +1,38 @@
+[
+  {
+    "arxiv_id": "2612.45895",
+    "version": 1,
+    "title": "ClaimPilot: An Agentic System for Auditable Healthcare Claims Anomaly Investigation",
+    "authors": [
+      "Xiangyu Wen",
+      "Xuchen Li",
+      "Ronald Hagan",
+      "Ning Wang",
+      "Kaixiong Zhou"
+    ],
+    "author_count": 5,
+    "categories": [
+      "cs.AI",
+      "cs.IR",
+      "cs.LG"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.45895",
+    "pdf_url": "https://arxiv.org/pdf/2612.45895v1",
+    "github_url": "",
+    "published": "2026-12-29",
+    "tags": [
+      "Agentic System",
+      "LLM Agent",
+      "Anomaly Investigation",
+      "Temporal Analysis",
+      "Evidence-linked Report",
+      "Tool Use",
+      "Multi-view Analysis",
+      "Auditable Diagnosis",
+      "Healthcare Claims",
+      "Graph-based Detection"
+    ],
+    "relevance_score": 7.5,
+    "md_path": "data/2026/12/29/claimpilot-an-agentic-system-for-auditable-healthcare-claims-anomaly-investigati.md"
+  }
+]
