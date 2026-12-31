@@ -1,0 +1,30 @@
+[
+  {
+    "arxiv_id": "2612.47513",
+    "version": 1,
+    "title": "xSleep-RAG: Retrieval-Augmented Generation for Explainable Sleep Foundation Models",
+    "authors": [
+      "Young-Seok Kweon",
+      "Gi-Hwan Shin"
+    ],
+    "author_count": 2,
+    "categories": [
+      "cs.CL"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.47513",
+    "pdf_url": "https://arxiv.org/pdf/2612.47513v1",
+    "github_url": "",
+    "published": "2026-12-30",
+    "tags": [
+      "Agentic Time Series",
+      "RAG",
+      "可解释时序分析",
+      "时序报告生成",
+      "医疗时序基础模型",
+      "故障诊断迁移",
+      "证据溯源"
+    ],
+    "relevance_score": 7.5,
+    "md_path": "data/2026/12/30/xsleep-rag-retrieval-augmented-generation-for-explainable-sleep-foundation-model.md"
+  }
+]
