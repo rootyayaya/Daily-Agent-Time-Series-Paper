@@ -1,0 +1,67 @@
+[
+  {
+    "arxiv_id": "2612.50131",
+    "version": 1,
+    "title": "Localizing Numerical Failure Modes in Large Language Model-Based Fault Diagnosis for Predictive Maintenance: A Step-Level Evaluation Across Models",
+    "authors": [
+      "A. F. M. Farhad",
+      "Sukanta Nath",
+      "Dipta Dhar",
+      "Md Sadman Hafiz"
+    ],
+    "author_count": 4,
+    "categories": [
+      "cs.LG",
+      "cs.CL"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.50131",
+    "pdf_url": "https://arxiv.org/pdf/2612.50131v1",
+    "github_url": "",
+    "published": "2026-12-31",
+    "tags": [
+      "LLM故障诊断",
+      "预测性维护",
+      "工业传感器解释",
+      "步骤级评估",
+      "数值推理",
+      "工具调用",
+      "SHAP可解释性",
+      "诊断报告生成",
+      "AI4I 2020",
+      "验证器"
+    ],
+    "relevance_score": 7.5,
+    "md_path": "data/2026/12/31/localizing-numerical-failure-modes-in-large-language-model-based-fault-diagnosis.md"
+  },
+  {
+    "arxiv_id": "2612.50186",
+    "version": 1,
+    "title": "Heuristic Learning for Time Series Forecasting: Beating Neural Forecasters with Code and Common Sense",
+    "authors": [
+      "Du Yin",
+      "Yue Tan",
+      "Lindong Xie",
+      "Jing Du",
+      "Xiachong Lin"
+    ],
+    "author_count": 11,
+    "categories": [
+      "cs.LG"
+    ],
+    "arxiv_url": "https://arxiv.org/abs/2612.50186",
+    "pdf_url": "https://arxiv.org/pdf/2612.50186v1",
+    "github_url": "https://github.com/lixus7/HeurTS",
+    "published": "2026-12-31",
+    "tags": [
+      "LLM代码生成",
+      "时序预测",
+      "可解释规则",
+      "自反思",
+      "无权重模型",
+      "启发式学习",
+      "时序基础模型对比"
+    ],
+    "relevance_score": 7.5,
+    "md_path": "data/2026/12/31/heuristic-learning-for-time-series-forecasting-beating-neural-forecasters-with-c.md"
+  }
+]
